@@ -1,0 +1,25 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.container {
+    max-width: 960px;
+}
+
+h1 {
+    color: #343a40;
+}
+
+.lead {
+    color: #6c757d;
+}
+
+.btn-primary {
+    background-color: #25D366;
+    border-color: #25D366;
+}
+
+.btn-primary:hover {
+    background-color: #128C7E;
+    border-color: #128C7E;
+}
